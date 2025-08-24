@@ -1,0 +1,73 @@
+{
+  "realm" : "test-app-on-virtual-machine",
+  "users" : [ {
+    "id" : "bf8d00e1-47e1-4e82-a47f-24ce84beac2d",
+    "username" : "user1",
+    "firstName" : "user1",
+    "lastName" : "user1",
+    "email" : "user1@gmail.com",
+    "emailVerified" : false,
+    "createdTimestamp" : 1709892349266,
+    "enabled" : true,
+    "totp" : false,
+    "credentials" : [ {
+      "id" : "d7fde613-72b8-4819-84d4-18c25963c83b",
+      "type" : "password",
+      "userLabel" : "My password",
+      "createdDate" : 1709892367178,
+      "secretData" : "{\"value\":\"hE27gtENsQRM/XrzdIDTIlBOVxsVX+hLGVkGOnTSAvCIq7uCD9h0O0El1N7p1IWzBSSk/o+P3TnycW4GitVz4Q==\",\"salt\":\"cBnIuhKDtGDD/8pBhIkpng==\",\"additionalParameters\":{}}",
+      "credentialData" : "{\"hashIterations\":210000,\"algorithm\":\"pbkdf2-sha512\",\"additionalParameters\":{}}"
+    } ],
+    "disableableCredentialTypes" : [ ],
+    "requiredActions" : [ ],
+    "realmRoles" : [ "default-roles-test-app-on-virtual-machine", "No Credits" ],
+    "notBefore" : 0,
+    "groups" : [ ]
+  }, {
+    "id" : "3bb2b5db-375f-4420-8b35-376ba9c192bc",
+    "username" : "user2",
+    "firstName" : "user2",
+    "lastName" : "user2",
+    "email" : "user2@gmail.com",
+    "emailVerified" : false,
+    "createdTimestamp" : 1709892387187,
+    "enabled" : true,
+    "totp" : false,
+    "credentials" : [ {
+      "id" : "892a2913-ab0a-424c-8ffe-e2029d9e529a",
+      "type" : "password",
+      "userLabel" : "My password",
+      "createdDate" : 1709892403467,
+      "secretData" : "{\"value\":\"ivri2HCApsYkwD6enawYG6zWXQzPBFIjZkqzzFVJSwaKLN3CPxB2piULsHQ2OV95PCqeLdBsmWn/fPUMfpOZnQ==\",\"salt\":\"DDF0Lbwj915eo8byQEPP9A==\",\"additionalParameters\":{}}",
+      "credentialData" : "{\"hashIterations\":210000,\"algorithm\":\"pbkdf2-sha512\",\"additionalParameters\":{}}"
+    } ],
+    "disableableCredentialTypes" : [ ],
+    "requiredActions" : [ ],
+    "realmRoles" : [ "default-roles-test-app-on-virtual-machine", "Single Machine Access" ],
+    "notBefore" : 0,
+    "groups" : [ ]
+  }, {
+    "id" : "9565a19a-b646-419f-bec3-73c029dda31f",
+    "username" : "user3",
+    "firstName" : "user3",
+    "lastName" : "user3",
+    "email" : "user3@gmail.com",
+    "emailVerified" : false,
+    "createdTimestamp" : 1709892434258,
+    "enabled" : true,
+    "totp" : false,
+    "credentials" : [ {
+      "id" : "87c1db7f-78b6-44be-aec1-0bb7096ba173",
+      "type" : "password",
+      "userLabel" : "My password",
+      "createdDate" : 1709892446778,
+      "secretData" : "{\"value\":\"YXRU24KItcYFgM5Uf/gmInDPjrdRg1Gyxr3pCs/GoUIijRfIHliGoRN9exupMgYuVEcPTvUjd/VOAMQ34NfYlw==\",\"salt\":\"u12X0OVKEFXCtr18ohjG6Q==\",\"additionalParameters\":{}}",
+      "credentialData" : "{\"hashIterations\":210000,\"algorithm\":\"pbkdf2-sha512\",\"additionalParameters\":{}}"
+    } ],
+    "disableableCredentialTypes" : [ ],
+    "requiredActions" : [ ],
+    "realmRoles" : [ "default-roles-test-app-on-virtual-machine", "Multiple OS Access" ],
+    "notBefore" : 0,
+    "groups" : [ ]
+  } ]
+}
